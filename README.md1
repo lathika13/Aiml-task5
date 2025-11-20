@@ -1,0 +1,61 @@
+ Task 5 – Decision Trees & Random Forests
+
+## 📌 Objective
+In this task, I learned:
+- Train a Decision Tree Classifier  
+- Visualize the decision tree  
+- Control overfitting using max_depth  
+- Train a Random Forest Classifier  
+- Compare performance of both models  
+- Interpret feature importance  
+- Perform cross-validation  
+
+---
+
+## 📁 Dataset Used
+Heart Disease Dataset  
+File: heart.csv
+
+---
+
+## ⚙️ Models Used
+
+### 1️⃣ Decision Tree Classifier
+- Trained the model  
+- Measured accuracy  
+- Visualized the tree  
+- Controlled overfitting (max_depth=4)
+
+### 2️⃣ Random Forest Classifier
+- Used 100 trees (n_estimators=100)  
+- Better accuracy than single tree  
+- Feature importance plotted  
+- 5-fold cross-validation applied  
+
+---
+
+## 📈 Results (Fill with your model output)
+- Decision Tree Accuracy:  
+- Decision Tree (max_depth=4) Accuracy:  
+- Random Forest Accuracy:  
+- Cross-validation Accuracy:  
+
+---
+
+## 📦 Files Included
+- decision_tree_random_forest.ipynb  
+- heart.csv  
+- task 5.pdf  
+- README.md  
+
+---
+
+## 📝 Interview Questions Covered
+- How a decision tree works  
+- What is entropy & information gain  
+- Random forest vs single decision tree  
+- What is overfitting & how to prevent  
+- What is bagging  
+- How to visualize a decision tree  
+- Feature importance meaning  
+- Pros & cons of Random Forest
